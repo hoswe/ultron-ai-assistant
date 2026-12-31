@@ -23,7 +23,15 @@ The API key is kept in memory only while the app is open. It is not written to t
 
 ## GitHub
 
-This folder is ready to initialize as a Git repository. To publish it, create an empty repository on GitHub, then run the commands shown by GitHub for pushing an existing repository. Keep API keys out of commits.
+Repository: <https://github.com/hoswe/ultron-ai-assistant>
+
+Clone it with:
+
+```powershell
+git clone https://github.com/hoswe/ultron-ai-assistant.git
+```
+
+Keep API keys out of commits.
 
 ## Notes
 
